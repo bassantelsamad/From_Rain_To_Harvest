@@ -69,33 +69,6 @@ Analyze how pesticide use, temperature, and rainfall relate to crop yield across
 
 ---
 
-## 📈 Dashboard Pages
-
-1. Introduction
-2. Global Overview
-3. Temperature and Yield
-4. Pesticides and Yield
-5. Climate and Crops
-6. Sustainable Agriculture and Conclusion
-7. Crop Details (opens by drill through from any crop)
-
-Each page starts with a question and ends with a short answer. Users can filter by **crop**, **year** and **country**.
-
----
-
-## 📊 Key Numbers and Findings
-
-- **168** countries, **10** crops, **27** years, **4** datasets
-- Total pesticide use rose about **79%** between 1990 and 2016
-- Average temperature rose about **0.5°C** between 1990 and 2013
-- Hotter countries tend to have lower yields for most crops (cassava is an exception)
-- More pesticide use goes with higher yield, but the link is moderate
-- Rainfall shows little relationship with yield
-- The crop itself matters most: potatoes about **17 t/ha** against soybeans about **1.6 t/ha**
-- Results show **association, not cause**
-
----
-
 ## ✅ Success Indicators (KPIs)
 
 1. **Data quality and reliability.** The four data sources (pesticides, yield, rainfall, and temperature) are cleaned, standardized, and combined into one consistent dataset, with unified country names, handled missing values, and no broken links between tables.
