@@ -107,7 +107,7 @@ From_Rain_To_Harvest/
 ├── 📁 Raw_Data/              # Original data files
 ├── 📁 Python/                # Jupyter notebook (data check and charts)
 ├── 📁 Excel_Dashboard/       # Excel dashboard
-├── 📁 images/                # Infographic and dashboard screenshots
+├── 📁 images/                # Infographic
 ├── 📊 Power BI dashboard (.pbix)
 ├── 📑 Presentation (.pptx)
 └── 📄 README.md
