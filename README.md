@@ -105,7 +105,6 @@ All project files are available here:
 From_Rain_To_Harvest/
 │
 ├── 📁 Raw_Data/              # Original data files
-├── 📁 Cleaned_Data/          # Cleaned datasets
 ├── 📁 Python/                # Jupyter notebook (data check and charts)
 ├── 📁 Excel_Dashboard/       # Excel dashboard
 ├── 📁 images/                # Infographic and dashboard screenshots
