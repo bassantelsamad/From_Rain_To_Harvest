@@ -65,7 +65,7 @@ Analyze how pesticide use, temperature, and rainfall relate to crop yield across
 | Bassant Elsamad | Python data exploration and analysis, data modeling for the Power BI dashboard (galaxy schema) |
 | Arwa Saleh | Dashboard design |
 | Habib Gamal and Amal Ebrahim | Excel dashboard |
-| Amal Ebrahim | Final report and presentation, including documenting the cleaning steps and writing insights |
+| Amal Ebrahim | Final report and presentation |
 
 ---
 
