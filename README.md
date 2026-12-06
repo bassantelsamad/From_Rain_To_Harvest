@@ -36,7 +36,7 @@ Analyze how pesticide use, temperature, and rainfall relate to crop yield across
 
 1. Bassant Ehab Hassan Elsamad (Team Leader)
 2. Amal Ebrahim Mostafa Mohammed
-3. Habib Gamal Farouk Hassan Khalil Alsharkawy
+3. Habib Gamal Farouk Alsharkawy
 4. Arwa Saleh Admyen Shouab
 
 ---
