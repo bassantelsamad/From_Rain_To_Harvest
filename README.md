@@ -103,11 +103,11 @@ All project files are available here:
 ```text
 From_Rain_To_Harvest/
 ├── 📁 Raw Data/                        # Original dataset files
-├── 📊 Excel Dashboard .xlsx            # Interactive Excel dashboard (Power Pivot & Galaxy Schema)
+├── 📊 Excel Dashboard .xlsx            # Interactive Excel dashboard
 ├── 📈 From Rain To Harvest pb.pbix     # Interactive Power BI dashboard
 ├── 🖼️ Infographic.png                  # Project summary infographic
 ├── 📑 Presentation .pptx               # Final project presentation
-├── 🐍 Python.ipynb                     # Jupyter notebook (data cleaning, EDA & charts)
+├── 🐍 Python.ipynb                     # Jupyter notebook (EDA & charts)
 └── 📝 README.md                        # Project documentation
 ```
 
