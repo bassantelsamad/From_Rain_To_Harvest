@@ -100,17 +100,15 @@ All project files are available here:
 
 ## 📂 Repository Structure
 
-```
+```text
 From_Rain_To_Harvest/
-│
-├── 📁 Raw_Data/              # Original data files
-├── 📁 Python/                # Jupyter notebook (data check and charts)
-├── 📁 Excel_Dashboard/       # Excel dashboard
-├── 📁 images/                # Infographic
-├── 📊 Power BI dashboard (.pbix)
-├── 📑 Presentation (.pptx)
-└── 📄 README.md
-```
+├── 📁 Raw Data/                        # Original dataset files
+├── 📊 Excel Dashboard .xlsx            # Interactive Excel dashboard (Power Pivot & Galaxy Schema)
+├── 📈 From Rain To Harvest pb.pbix     # Interactive Power BI dashboard
+├── 🖼️ Infographic.png                  # Project summary infographic
+├── 📑 Presentation .pptx               # Final project presentation
+├── 🐍 Python.ipynb                     # Jupyter notebook (data cleaning, EDA & charts)
+└── 📝 README.md                        # Project documentation
 
 ---
 
